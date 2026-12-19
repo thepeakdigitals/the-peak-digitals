@@ -1,0 +1,13 @@
+{
+  "name": "the-peak-digitals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Peak Digitals — freelance website (static site built with Eleventy)",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve --watch"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0"
+  }
+}

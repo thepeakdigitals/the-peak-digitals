@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ seo_title if seo_title else title + ' | ' + site.name }}</title>
+  <meta name="description" content="{{ seo_description if seo_description else site.description }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <meta name="robots" content="index, follow">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ seo_title if seo_title else title }}">
+  <meta property="og:description" content="{{ seo_description if seo_description else site.description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ seo_title if seo_title else title }}">
+  <meta name="twitter:description" content="{{ seo_description if seo_description else site.description }}">
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": {{ site.name | dump }},
+    "url": {{ site.url | dump }},
+    "description": {{ site.description | dump }},
+    "telephone": {{ site.phone1 | dump }},
+    "email": {{ site.email | dump }},
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ibadan",
+      "addressRegion": "Oyo State",
+      "addressCountry": "NG"
+    },
+    "areaServed": "Ibadan, Oyo State, Nigeria"
+  }
+  </script>
+</head>
+<body>
+  {% include "partials/header.njk" %}
+  <main>
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+  <script>
+    (function () {
+      var toggle = document.querySelector('.menu-toggle');
+      var nav = document.getElementById('nav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', function () { nav.classList.toggle('open'); });
+      }
+    })();
+  </script>
+</body>
+</html>

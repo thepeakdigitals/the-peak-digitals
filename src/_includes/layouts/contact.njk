@@ -1,0 +1,56 @@
+---
+layout: base.njk
+---
+{% from "partials/icon.njk" import icon %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ hero_heading or title }}</h1>
+    {% if hero_subheading %}<p class="lead">{{ hero_subheading }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="contact">
+      <h2>Send me a message</h2>
+      <p class="lead">Fill in the form and I'll reply within 24 hours.</p>
+      <form class="form" action="#" method="post">
+        <div>
+          <label for="name">First name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="Your phone number">
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+        </div>
+        <div>
+          <button class="btn btn-gold" type="submit">Send message</button>
+          <p class="note">Prefer email? Write to <a href="mailto:{{ site.email }}" style="color:var(--gold)">{{ site.email }}</a></p>
+        </div>
+      </form>
+    </div>
+
+    <aside>
+      <div class="info-card">
+        <h3>Contact details</h3>
+        <div class="info-line">{{ icon('pin') | safe }}<div><strong>Location</strong>{{ site.location }}</div></div>
+        <div class="info-line">{{ icon('phone') | safe }}<div><strong>Call</strong><a href="tel:{{ site.phone1 | replace(' ', '') }}">{{ site.phone1 }}</a>{% if site.phone2 %}<br><a href="tel:{{ site.phone2 | replace(' ', '') }}">{{ site.phone2 }}</a>{% endif %}</div></div>
+        <div class="info-line">{{ icon('mail') | safe }}<div><strong>Email</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></div>
+      </div>
+      <div class="info-card mt-2">
+        <h3>Quick answers</h3>
+        <p class="muted small">Ibadan-based, working with clients across Nigeria, the US and the UK. Free 20-minute discovery call for new projects.</p>
+        <a class="btn btn-outline" href="/faq/">Read the FAQ</a>
+      </div>
+    </aside>
+  </div>
+</section>

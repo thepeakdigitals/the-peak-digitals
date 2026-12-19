@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="/">
+        <img src="/assets/logo.svg" alt="{{ site.name }} logo" width="34" height="34">
+        <span>{{ site.name }}</span>
+      </a>
+      <p class="small">{{ site.description }}</p>
+    </div>
+    <div>
+      <span class="footer-head">Explore</span>
+      {% for item in navigation %}
+      <a href="{{ item.url }}">{{ item.label }}</a><br>
+      {% endfor %}
+    </div>
+    <div>
+      <span class="footer-head">Contact</span>
+      <p class="small">
+        {{ site.location }}<br>
+        <a href="tel:{{ site.phone1 | replace(' ', '') }}">{{ site.phone1 }}</a><br>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    &copy; {{ year }} {{ site.name }}. All rights reserved.
+  </div>
+</footer>

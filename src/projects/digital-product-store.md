@@ -1,0 +1,8 @@
+---
+permalink: false
+title: Digital Product Store Setup
+category: Ecommerce
+description: Helped a client create an online store on STAN to sell her digital products.
+result: A live store selling digital products with delivery handled automatically.
+tags: projects
+---

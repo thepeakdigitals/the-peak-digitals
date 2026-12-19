@@ -1,0 +1,26 @@
+---
+layout: base.njk
+---
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ hero_heading or title }}</h1>
+    {% if hero_subheading %}<p class="lead">{{ hero_subheading }}</p>{% endif %}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    <div class="faq" style="max-width:820px;margin:0 auto">
+      {% for f in collections.faqs %}
+      <details>
+        <summary>{{ f.data.question }}</summary>
+        <p>{{ f.data.answer | markdownify | safe }}</p>
+      </details>
+      {% endfor %}
+    </div>
+    <div class="cta-band mt-3">
+      <h2>Still have a question?</h2>
+      <p>Send me a message and I'll reply within 24 hours.</p>
+      <a class="btn btn-gold" href="/contact/">Contact me</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,35 @@
+---
+layout: base.njk
+---
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ hero_heading or title }}</h1>
+    {% if hero_subheading %}<p class="lead">{{ hero_subheading }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid-3">
+      {% for p in collections.projects %}
+      <article class="proj">
+        <div class="thumb">
+          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}">{% else %}{{ p.data.category or 'Project' }}{% endif %}
+        </div>
+        <div class="body">
+          <span class="tag">{{ p.data.category or 'Project' }}</span>
+          <h3>{{ p.data.title }}</h3>
+          <p>{{ p.data.description }}</p>
+          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    <div class="cta-band mt-3">
+      <h2>Want results like these?</h2>
+      <p>Tell me about your project and I'll reply within 24 hours.</p>
+      <a class="btn btn-gold" href="/contact/">Start your project</a>
+    </div>
+  </div>
+</section>

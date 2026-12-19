@@ -1,0 +1,96 @@
+# Pages CMS configuration — the admin panel at yoursite.com/admin
+# Every save here becomes a commit in the GitHub repository.
+media:
+  input: src/assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: settings
+    label: Site settings
+    type: file
+    path: src/_data/site.json
+    fields:
+      - { name: name, type: string, required: true, label: Site name }
+      - { name: tagline, type: string, label: Tagline }
+      - { name: description, type: text, label: Default SEO description }
+      - { name: url, type: string, label: Website URL }
+      - { name: phone1, type: string, label: 'Phone 1' }
+      - { name: phone2, type: string, label: 'Phone 2' }
+      - { name: email, type: string, label: Email }
+      - { name: location, type: string, label: Location }
+      - { name: facebook, type: string, label: Facebook URL }
+      - { name: linkedin, type: string, label: LinkedIn URL }
+      - { name: instagram, type: string, label: Instagram URL }
+
+  - name: pages
+    label: Pages
+    type: collection
+    path: src/pages
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true, label: Page title }
+      - { name: seo_title, type: string, label: 'SEO title (shown in Google)' }
+      - { name: seo_description, type: text, label: 'SEO description (shown in Google)' }
+      - name: layout
+        type: select
+        label: Page design
+        options:
+          values: [home.njk, page.njk, services.njk, projects.njk, contact.njk, faq.njk]
+        default: page.njk
+      - { name: hero_heading, type: string, label: 'Big heading' }
+      - { name: hero_subheading, type: text, label: 'Small intro text under the heading' }
+      - { name: body, type: rich-text, label: 'Page content' }
+
+  - name: services
+    label: Services
+    type: collection
+    path: src/services
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true, label: Service name }
+      - { name: summary, type: text, label: 'Short description' }
+      - { name: description, type: rich-text, label: 'Full description' }
+      - name: icon
+        type: select
+        options:
+          values: [code, chart, search, pen, users, book]
+        default: code
+      - name: group
+        type: select
+        label: Section
+        options:
+          values: [digital, books]
+        default: digital
+      - { name: order, type: number, label: Order }
+
+  - name: projects
+    label: Projects
+    type: collection
+    path: src/projects
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true, label: Project name }
+      - { name: category, type: string, label: Category }
+      - { name: description, type: text, label: Description }
+      - { name: result, type: string, label: 'Result / outcome' }
+      - { name: image, type: image, label: Project image }
+
+  - name: testimonials
+    label: Testimonials
+    type: collection
+    path: src/testimonials
+    filename: '{primary}.md'
+    fields:
+      - { name: quote, type: text, required: true, label: Client quote }
+      - { name: name, type: string, required: true, label: Client name }
+      - { name: role, type: string, label: Role / business }
+      - { name: country, type: string, label: Country }
+
+  - name: faqs
+    label: FAQs
+    type: collection
+    path: src/faqs
+    filename: '{primary}.md'
+    fields:
+      - { name: question, type: string, required: true, label: Question }
+      - { name: answer, type: rich-text, label: Answer }

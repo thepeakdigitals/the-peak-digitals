@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <img src="/assets/logo.svg" alt="{{ site.name }} logo" width="34" height="34">
+      <span>{{ site.name }}</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open menu">&#9776;</button>
+    <ul class="nav-links" id="nav">
+      {% for item in navigation %}
+      <li><a href="{{ item.url }}" class="{{ 'active' if page.url == item.url else '' }}">{{ item.label }}</a></li>
+      {% endfor %}
+      <li><a class="btn btn-gold" href="/contact/">Get a Free Quote</a></li>
+    </ul>
+  </div>
+</header>

@@ -1,0 +1,149 @@
+---
+layout: base.njk
+---
+{% from "partials/icon.njk" import icon %}
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">{{ site.tagline }}</span>
+    <h1>{{ hero_heading or 'Website Development, SEO &amp; Book Production in Nigeria' }}</h1>
+    <p class="lead">{{ hero_subheading or site.description }}</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="/contact/">Get a Free Quote</a>
+      <a class="btn btn-ghost" href="/projects/">See My Work</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>{{ collections.services.length }}</strong>Core services</div>
+      <div><strong>{{ collections.projects.length }}+</strong>Projects delivered</div>
+      <div><strong>100%</strong>On-time delivery</div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">What I do</span>
+      <h2>Choose from our listed services</h2>
+      <p class="lead">Two areas, one goal: helping your business grow online — and helping your book reach readers.</p>
+    </div>
+
+    <h3 class="group-title">Digital Branding &amp; Identity</h3>
+    <div class="grid grid-3">
+      {% for s in collections.services if s.data.group == 'digital' %}
+      <div class="card hover">
+        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
+        <h3>{{ s.data.title }}</h3>
+        <p>{{ s.data.summary }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
+    <h3 class="group-title">Book &amp; Ebook Production</h3>
+    <div class="grid grid-3">
+      {% for s in collections.services if s.data.group == 'books' %}
+      <div class="card hover">
+        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
+        <h3>{{ s.data.title }}</h3>
+        <p>{{ s.data.summary }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">Why me</span>
+      <h2>Working with me is simple</h2>
+      <p class="lead">I listen carefully to your business goals and shape the work around them — then I stay with you after launch.</p>
+      <ul class="checks">
+        <li>{{ icon('check') | safe }}<span><strong>Clear communication</strong> — I listen to your goals and make the work fit them.</span></li>
+        <li>{{ icon('check') | safe }}<span><strong>Service as described</strong> — I deliver quality work exactly as agreed.</span></li>
+        <li>{{ icon('check') | safe }}<span><strong>On-time delivery</strong> — before the deadline, or on it. No delays.</span></li>
+        <li>{{ icon('check') | safe }}<span><strong>Ongoing support</strong> — I'm here for you after the project ends.</span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h2>Based in Ibadan, working everywhere</h2>
+      <p>I'm Olaogun Ismaheel, CEO of The Peak Digitals. I help service providers and ecommerce brands in Nigeria — and clients overseas — with web design, SEO, marketing automation and book production.</p>
+      <p class="mb-0"><a class="btn btn-gold" href="/about/">More about me</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Some of my past projects</h2>
+      <p class="lead">A few examples of work delivered for clients.</p>
+    </div>
+    <div class="grid grid-3 mt-3">
+      {% for p in collections.projects.slice(0, 6) %}
+      <article class="proj">
+        <div class="thumb">
+          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}">{% else %}{{ p.data.category or 'Project' }}{% endif %}
+        </div>
+        <div class="body">
+          <span class="tag">{{ p.data.category or 'Project' }}</span>
+          <h3>{{ p.data.title }}</h3>
+          <p>{{ p.data.description }}</p>
+          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="center mt-3">
+      <a class="btn btn-outline" href="/projects/">View all projects</a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What clients say</h2>
+    </div>
+    <div class="grid grid-3 mt-3">
+      {% for t in collections.testimonials %}
+      <div class="quote">
+        <p>&ldquo;{{ t.data.quote }}&rdquo;</p>
+        <div class="who">
+          <div class="avatar">{{ t.data.name | first }}</div>
+          <div><strong>{{ t.data.name }}</strong><span>{{ t.data.role if t.data.role else '' }}{{ t.data.country if t.data.country else '' }}</span></div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq mt-3" style="max-width:820px;margin-left:auto;margin-right:auto">
+      {% for f in collections.faqs %}
+      <details>
+        <summary>{{ f.data.question }}</summary>
+        <p>{{ f.data.answer }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band">
+      <h2>Ready to start your project?</h2>
+      <p>Tell me about your business goal and I'll reply within 24 hours with clear next steps.</p>
+      <a class="btn btn-gold" href="/contact/">Get a Free Quote</a>
+    </div>
+  </div>
+</section>

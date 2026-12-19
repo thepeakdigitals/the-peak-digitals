@@ -1,0 +1,49 @@
+---
+layout: base.njk
+---
+{% from "partials/icon.njk" import icon %}
+
+<section class="page-hero">
+  <div class="wrap">
+    <h1>{{ hero_heading or title }}</h1>
+    {% if hero_subheading %}<p class="lead">{{ hero_subheading }}</p>{% endif %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h3 class="group-title">Digital Branding &amp; Identity</h3>
+    <div class="services-list">
+      {% for s in collections.services if s.data.group == 'digital' %}
+      <div class="service-row">
+        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
+        <div>
+          <h3>{{ s.data.title }}</h3>
+          <p class="muted">{{ s.data.summary }}</p>
+          {{ s.data.description | safe }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <h3 class="group-title">Book &amp; Ebook Production</h3>
+    <div class="services-list">
+      {% for s in collections.services if s.data.group == 'books' %}
+      <div class="service-row">
+        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
+        <div>
+          <h3>{{ s.data.title }}</h3>
+          <p class="muted">{{ s.data.summary }}</p>
+          {{ s.data.description | safe }}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="cta-band mt-3">
+      <h2>Not sure which service fits?</h2>
+      <p>Send me a message and I'll recommend the right starting point.</p>
+      <a class="btn btn-gold" href="/contact/">Message me</a>
+    </div>
+  </div>
+</section>
