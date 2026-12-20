@@ -6,6 +6,7 @@ seo_description: >-
   with website development, SEO, marketing automation and Amazon book
   publishing.
 layout: home.njk
+permalink: /
 hero_heading: Welcome! Website Development, SEO & Book Production in Nigeria
 hero_subheading: >-
   Helping Nigerian businesses and authors achieve their goals through strategy,

@@ -1,5 +1,8 @@
-# Pages CMS configuration — the admin panel at yoursite.com/admin
+# Pages CMS configuration — the editor at https://app.pagescms.org/
 # Every save here becomes a commit in the GitHub repository.
+#
+# IMPORTANT: every front-matter key used by the site is listed below,
+# otherwise Pages CMS would drop it when saving. Do not remove keys.
 media:
   input: src/assets/uploads
   output: /assets/uploads
@@ -39,6 +42,7 @@ content:
         default: page.njk
       - { name: hero_heading, type: string, label: 'Big heading' }
       - { name: hero_subheading, type: text, label: 'Small intro text under the heading' }
+      - { name: permalink, type: string, label: 'URL path (leave unchanged)', readonly: true }
       - { name: body, type: rich-text, label: 'Page content' }
 
   - name: services
@@ -62,6 +66,8 @@ content:
           values: [digital, books]
         default: digital
       - { name: order, type: number, label: Order }
+      - { name: permalink, type: boolean, hidden: true }
+      - { name: tags, type: string, hidden: true, default: services }
 
   - name: projects
     label: Projects
@@ -74,6 +80,8 @@ content:
       - { name: description, type: text, label: Description }
       - { name: result, type: string, label: 'Result / outcome' }
       - { name: image, type: image, label: Project image }
+      - { name: permalink, type: boolean, hidden: true }
+      - { name: tags, type: string, hidden: true, default: projects }
 
   - name: testimonials
     label: Testimonials
@@ -85,6 +93,8 @@ content:
       - { name: name, type: string, required: true, label: Client name }
       - { name: role, type: string, label: Role / business }
       - { name: country, type: string, label: Country }
+      - { name: permalink, type: boolean, hidden: true }
+      - { name: tags, type: string, hidden: true, default: testimonials }
 
   - name: faqs
     label: FAQs
@@ -94,3 +104,5 @@ content:
     fields:
       - { name: question, type: string, required: true, label: Question }
       - { name: answer, type: rich-text, label: Answer }
+      - { name: permalink, type: boolean, hidden: true }
+      - { name: tags, type: string, hidden: true, default: faqs }
