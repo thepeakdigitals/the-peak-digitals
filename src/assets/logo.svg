@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="The Peak Digitals">
-  <rect width="64" height="64" rx="14" fill="#0b1f3a"/>
-  <circle cx="45" cy="19" r="5" fill="#f2b134"/>
-  <path d="M12 46 L26 25 L34 37 L41 29 L52 46 Z" fill="#f2b134"/>
-  <path d="M12 46 L52 46 L52 50 L12 50 Z" fill="#0b1f3a" opacity=".35"/>
-</svg>
