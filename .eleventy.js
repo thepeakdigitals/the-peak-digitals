@@ -12,6 +12,12 @@ module.exports = function (eleventyConfig) {
   // Current year (used in the footer)
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
 
+  // Build-time version stamp. It is added to every asset URL (CSS, images) so
+  // that after each deploy browsers fetch the new file instead of quietly
+  // reusing an old cached copy. (Assets are cached "immutable" for speed, so
+  // the URL itself has to change to force a refresh.)
+  eleventyConfig.addGlobalData("assetVersion", new Date().getTime());
+
   return {
     dir: {
       input: "src",
