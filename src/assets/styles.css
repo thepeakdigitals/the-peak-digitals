@@ -71,8 +71,16 @@ ul{margin:0}
 .menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
 
 /* Hero */
-.hero{background:radial-gradient(1200px 620px at 82% -12%,#232329 0%,var(--black) 56%);color:#fff;
-  padding:92px 0 84px;position:relative;overflow:hidden}
+.hero{
+  background:
+    linear-gradient(rgba(8,8,10,.80),rgba(8,8,10,.80)),
+    url("/assets/banner.jpg") center 30%/cover no-repeat,
+    radial-gradient(1200px 620px at 82% -12%,#232329 0%,var(--black) 56%);
+  color:#fff;
+  padding:92px 0 84px;
+  position:relative;
+  overflow:hidden;
+}
 .hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
   background:radial-gradient(circle,rgba(212,160,24,.22),transparent 65%);border-radius:50%}
 .hero h1{color:#fff;max-width:16ch;position:relative}
