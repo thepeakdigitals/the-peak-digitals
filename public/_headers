@@ -1,9 +1,19 @@
-# Static assets (logo, CSS) can be cached hard — they rarely change
+# CACHING RULES — please read before changing anything.
+#
+# Every asset (CSS, images) is served with a version number in its URL, e.g.
+#     /assets/styles.css?v=1797813733146
+# That version is stamped at build time and changes on EVERY deploy, so the URL
+# is always new. Browsers and Cloudflare therefore always fetch the latest file.
+# That is what makes updates appear immediately.
+#
+# Because of that, assets can be cached hard (fast repeat loads) — their URLs
+# never repeat, so a cached copy can never go stale.
+
 /assets/*
   Cache-Control: public, max-age=31556952, immutable
 
-# Everything else (HTML pages, sitemap, robots) must always be fresh,
-# so edits show up immediately instead of being cached for days.
+# HTML pages must ALWAYS be fresh so new content shows up at once.
+# (max-age=0 + must-revalidate = the browser asks the server every time.)
 /*
   Cache-Control: public, max-age=0, s-maxage=0, must-revalidate
   X-Content-Type-Options: nosniff
