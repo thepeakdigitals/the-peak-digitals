@@ -21,7 +21,7 @@
   --maxw:1120px;
   /* The two (and only two) fonts used on the whole site */
   --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --serif:"Playfair Display",Georgia,"Times New Roman",Times,serif;
+  --serif:"Prata",Georgia,"Times New Roman",Times,serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -37,7 +37,7 @@ body{
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,h4{line-height:1.15;margin:0 0 .5em;color:var(--black);font-weight:700;letter-spacing:-.01em;font-family:var(--sans)}
-h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;line-height:1.08}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.12}
 h1{font-size:clamp(2.1rem,4.8vw,3.5rem)}
 h2{font-size:clamp(1.6rem,3.2vw,2.35rem)}
 h3{font-size:1.12rem}
