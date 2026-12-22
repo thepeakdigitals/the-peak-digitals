@@ -3,9 +3,9 @@ title: About
 layout: page.njk
 permalink: /about/
 seo_title: About Olaogun Ismaheel | The Peak Digitals
-seo_description: Meet Olaogun Ismaheel, CEO of The Peak Digitals — a digital strategist in Ibadan, Nigeria, helping businesses with web design, SEO, marketing automation and book production.
+seo_description: Meet Olaogun Ismaheel, CEO of The Peak Digitals — a digital strategist helping businesses worldwide with web design, SEO, marketing automation and book production.
 hero_heading: About Olaogun Ismaheel
-hero_subheading: Digital strategist, founder and author-support specialist based in Ibadan, Oyo State, Nigeria.
+hero_subheading: Digital strategist, founder and author-support specialist — working with clients worldwide.
 ---
 
 Hello! I'm **Olaogun Ismaheel**, the CEO of The Peak Digitals.
@@ -25,6 +25,6 @@ Good work starts with listening. Before I write a line of code or a single word,
 
 ### Where I'm based
 
-Ibadan, Oyo State, Nigeria — working with clients across Nigeria, the United States and the United Kingdom.
+I'm based in **Ibadan, Nigeria**, and work remotely with clients across the **United States**, the **United Kingdom** and worldwide.
 
 If you have a project in mind, [send me a message](/contact/) and let's talk.
