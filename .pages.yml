@@ -19,6 +19,9 @@ content:
       - { name: url, type: string, label: Website URL }
       - { name: phone1, type: string, label: 'Phone 1' }
       - { name: phone2, type: string, label: 'Phone 2' }
+      - { name: phone1_intl, type: string, label: 'Phone 1 (international format)' }
+      - { name: phone2_intl, type: string, label: 'Phone 2 (international format)' }
+      - { name: whatsapp, type: string, label: 'WhatsApp link' }
       - { name: email, type: string, label: Email }
       - { name: facebook, type: string, label: Facebook URL }
       - { name: linkedin, type: string, label: LinkedIn URL }

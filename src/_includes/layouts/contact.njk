@@ -43,8 +43,9 @@ layout: base.njk
       <div class="info-card">
         <h3>Contact details</h3>
         <div class="info-line">{{ icon('pin') | safe }}<div><strong>Working with</strong>Clients worldwide</div></div>
-        <div class="info-line">{{ icon('phone') | safe }}<div><strong>Call</strong><a href="tel:{{ site.phone1 | replace(' ', '') }}">{{ site.phone1 }}</a>{% if site.phone2 %}<br><a href="tel:{{ site.phone2 | replace(' ', '') }}">{{ site.phone2 }}</a>{% endif %}</div></div>
+        <div class="info-line">{{ icon('phone') | safe }}<div><strong>Call</strong><a href="tel:+2349168156897">+234 916 815 6897</a>{% if site.phone2_intl %}<br><a href="tel:+2347042078800">{{ site.phone2_intl }}</a>{% endif %}</div></div>
         <div class="info-line">{{ icon('mail') | safe }}<div><strong>Email</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></div>
+        <div class="info-line">{{ icon('phone') | safe }}<div><strong>WhatsApp</strong><a href="{{ site.whatsapp }}" target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
       </div>
       <div class="info-card mt-2">
         <h3>Quick answers</h3>
