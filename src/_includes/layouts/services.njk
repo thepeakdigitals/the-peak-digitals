@@ -14,29 +14,33 @@ layout: base.njk
   <div class="wrap">
     <h3 class="group-title">Digital Branding &amp; Identity</h3>
     <div class="services-list">
-      {% for s in collections.services if s.data.group == 'digital' %}
+      {% for s in collections.services %}
+      {% if s.data.group == 'digital' %}
       <div class="service-row">
         <div class="icon">{{ icon(s.data.icon) | safe }}</div>
         <div>
           <h3>{{ s.data.title }}</h3>
           <p class="muted">{{ s.data.summary }}</p>
-          {{ s.data.description | safe }}
+          {{ s.data.description | markdownify | safe }}
         </div>
       </div>
+      {% endif %}
       {% endfor %}
     </div>
 
     <h3 class="group-title">Book &amp; Ebook Production</h3>
     <div class="services-list">
-      {% for s in collections.services if s.data.group == 'books' %}
+      {% for s in collections.services %}
+      {% if s.data.group == 'books' %}
       <div class="service-row">
         <div class="icon">{{ icon(s.data.icon) | safe }}</div>
         <div>
           <h3>{{ s.data.title }}</h3>
           <p class="muted">{{ s.data.summary }}</p>
-          {{ s.data.description | safe }}
+          {{ s.data.description | markdownify | safe }}
         </div>
       </div>
+      {% endif %}
       {% endfor %}
     </div>
 

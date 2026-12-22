@@ -30,23 +30,27 @@ layout: base.njk
 
     <h3 class="group-title">Digital Branding &amp; Identity</h3>
     <div class="grid grid-3">
-      {% for s in collections.services if s.data.group == 'digital' %}
+      {% for s in collections.services %}
+      {% if s.data.group == 'digital' %}
       <div class="card hover">
         <div class="icon">{{ icon(s.data.icon) | safe }}</div>
         <h3>{{ s.data.title }}</h3>
         <p>{{ s.data.summary }}</p>
       </div>
+      {% endif %}
       {% endfor %}
     </div>
 
     <h3 class="group-title">Book &amp; Ebook Production</h3>
     <div class="grid grid-3">
-      {% for s in collections.services if s.data.group == 'books' %}
+      {% for s in collections.services %}
+      {% if s.data.group == 'books' %}
       <div class="card hover">
         <div class="icon">{{ icon(s.data.icon) | safe }}</div>
         <h3>{{ s.data.title }}</h3>
         <p>{{ s.data.summary }}</p>
       </div>
+      {% endif %}
       {% endfor %}
     </div>
   </div>
