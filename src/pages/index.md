@@ -7,8 +7,8 @@ seo_description: >-
   publishing.
 layout: home.njk
 permalink: /
-hero_heading: Welcome! Website Development, SEO & Book Production in Nigeria
+hero_heading: Website Development, SEO & Book Production for Brands & Authors
 hero_subheading: >-
-  Helping Nigerian businesses and authors achieve their goals through strategy,
-  creativity and AI — with clear communication and on-time delivery.
+  Helping businesses and authors grow with strategy, creativity and AI — with
+  clear communication and on-time delivery.
 ---

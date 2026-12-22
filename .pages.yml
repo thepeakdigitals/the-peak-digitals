@@ -20,7 +20,6 @@ content:
       - { name: phone1, type: string, label: 'Phone 1' }
       - { name: phone2, type: string, label: 'Phone 2' }
       - { name: email, type: string, label: Email }
-      - { name: location, type: string, label: Location }
       - { name: facebook, type: string, label: Facebook URL }
       - { name: linkedin, type: string, label: LinkedIn URL }
       - { name: instagram, type: string, label: Instagram URL }
