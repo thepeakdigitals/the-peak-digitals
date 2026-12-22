@@ -6,6 +6,6 @@ answer: |
 
   **Digital branding & identity** — website development, SEO and online reputation, and marketing & automation.
 
-  **Book & ebook production** — ghostwriting, alpha & beta reading, editing, proofreading, formatting and publishing on Amazon and other platforms.
+  **Book & ebook production** — alpha & beta reading, editing, proofreading, formatting and publishing on Amazon and other platforms.
 tags: faqs
 ---

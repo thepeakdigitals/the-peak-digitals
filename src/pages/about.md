@@ -10,7 +10,7 @@ hero_subheading: Digital strategist, founder and author-support specialist — w
 
 Hello! I'm **Olaogun Ismaheel**, the CEO of The Peak Digitals.
 
-I help service providers and ecommerce brands grow with **website development, SEO, marketing and automation**. I also support authors from first idea to published book — **ghostwriting, alpha & beta reading, editing, proofreading, formatting and publishing on Amazon** and other platforms.
+I help service providers and ecommerce brands grow with **website development, SEO, marketing and automation**. I also support authors from first idea to published book — **alpha & beta reading, editing, proofreading, formatting and publishing on Amazon** and other platforms.
 
 ### What I believe
 
