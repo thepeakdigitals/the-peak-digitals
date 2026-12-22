@@ -14,14 +14,14 @@ I help service providers and ecommerce brands grow with **website development, S
 
 ### What I believe
 
-Good work starts with listening. Before I write a line of code or a single word, I want to understand your business goal — because the best website, campaign or book is the one built around *your* outcome.
+Good work starts with listening. Before I write a line of code or a single word, I want to understand your goal. The best website, campaign or book is the one built around *your* outcome.
 
 ### How I work
 
-- **Clear communication** — I listen carefully to your goals and shape the work around them.
-- **Service as described** — I deliver quality work exactly as agreed.
-- **On-time delivery** — I deliver before the deadline, or on it. No delays.
-- **Ongoing support** — I stay available after launch, whenever you need me.
+- **Clear communication** — I listen first, then do the work your way.
+- **Service as described** — you get what we agreed on.
+- **On-time delivery** — I finish on time, every time.
+- **Ongoing support** — I'm still here after launch.
 
 ### Where I'm based
 
