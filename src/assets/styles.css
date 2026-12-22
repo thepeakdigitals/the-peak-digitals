@@ -217,3 +217,14 @@ ul{margin:0}
   .hero{padding:70px 0}
   .contact,.cta-band{padding:30px}
 }
+
+/* Who I work with */
+.who-strip{padding:24px 0;border-bottom:1px solid var(--line);background:var(--bg)}
+.who-strip .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px}
+.who-label{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+.who-tag{font-size:14px;font-weight:500;color:var(--black);border:1px solid var(--line);border-radius:999px;padding:7px 16px;background:#fff}
+@media(max-width:640px){
+  .who-strip .wrap{justify-content:flex-start;gap:7px}
+  .who-tag{font-size:13px;padding:6px 13px}
+  .who-label{width:100%;margin:0 0 2px}
+}
