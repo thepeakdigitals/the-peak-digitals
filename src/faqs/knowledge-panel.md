@@ -1,4 +1,5 @@
 ---
+order: 7
 permalink: false
 question: What is a Google Knowledge Panel, and can you guarantee one?
 answer: |

@@ -4,6 +4,20 @@ module.exports = function (eleventyConfig) {
   // Render a markdown string (used for CMS rich-text fields stored in front matter)
   eleventyConfig.addFilter("markdownify", (str) => markdownIt.render(str || ""));
 
+  // Plain text: drop HTML tags and undo HTML entities (used to put FAQ
+  // answers into JSON-LD, where "&amp;" has to be a plain "&")
+  eleventyConfig.addFilter("striptags", (str) =>
+    String(str || "")
+      .replace(/<[^>]*>/g, " ")
+      .replace(/&amp;/g, "&")
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&#39;/g, "'")
+      .replace(/&quot;/g, '"')
+      .replace(/\s+/g, " ")
+      .trim()
+  );
+
   // Copy static assets straight to the output folder
   eleventyConfig.addPassthroughCopy("src/assets");
   // Put the contents of /public at the root of the output (robots.txt, _headers, …)

@@ -1,4 +1,5 @@
 ---
+order: 9
 permalink: false
 question: Do you help authors publish on Amazon?
 answer: |

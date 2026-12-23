@@ -23,16 +23,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/styles.css?v={{ assetVersion }}">
   <script type="application/ld+json">
-  {
+  {{ {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": {{ site.name | dump }},
-    "url": {{ site.url | dump }},
-    "description": {{ site.description | dump }},
-    "telephone": {{ site.phone1_intl | dump }},
-    "email": {{ site.email | dump }},
+    "name": site.name,
+    "url": site.url,
+    "description": site.description,
+    "telephone": site.phone1_intl,
+    "email": site.email,
     "areaServed": "Worldwide"
-  }
+  } | dump(2) | safe }}
   </script>
 </head>
 <body>

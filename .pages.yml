@@ -106,5 +106,6 @@ content:
     fields:
       - { name: question, type: string, required: true, label: Question }
       - { name: answer, type: rich-text, label: Answer }
+      - { name: order, type: number, label: 'Order (1 = first)' }
       - { name: permalink, type: boolean, hidden: true }
       - { name: tags, type: string, hidden: true, default: faqs }

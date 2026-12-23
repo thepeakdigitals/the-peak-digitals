@@ -10,13 +10,30 @@ layout: base.njk
 <section class="section">
   <div class="wrap">
     <div class="faq" style="max-width:820px;margin:0 auto">
-      {% for f in collections.faqs %}
+      {% for f in collections.faqs | sort(false, false, 'data.order') %}
       <details>
         <summary>{{ f.data.question }}</summary>
         <p>{{ f.data.answer | markdownify | safe }}</p>
       </details>
       {% endfor %}
     </div>
+
+    {% set qlist = [] %}
+    {% for f in collections.faqs | sort(false, false, 'data.order') %}
+    {% set qlist = qlist.concat([{
+      "@type": "Question",
+      "name": f.data.question,
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": f.data.answer | markdownify | striptags
+      }
+    }]) %}
+    {% endfor %}
+    {% if qlist.length %}
+    <script type="application/ld+json">
+    {{ { "@context": "https://schema.org", "@type": "FAQPage", "mainEntity": qlist } | dump(2) | safe }}
+    </script>
+    {% endif %}
     <div class="cta-band mt-3">
       <h2>Still have a question?</h2>
       <p>Send me a message and I'll reply within 24 hours.</p>
