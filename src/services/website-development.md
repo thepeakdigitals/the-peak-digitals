@@ -4,9 +4,9 @@ title: Website Development
 summary: A clean, fast website for authors, coaches, consultants and online stores.
 description: |
   Your website is often the first thing a customer sees. It should look professional and work well on every device.
-
-  I build websites that look good and bring you customers. Whether you need a simple business site or a full online store, I'll build it around your goals.
-
+  
+  I build websites that bring in customers. Whether you need a simple business site or a full online store, I'll build it around what you need.
+  
   **What you get:** design, development, mobile-friendly layout, contact forms, basic SEO setup and a handover walkthrough.
 icon: code
 group: digital

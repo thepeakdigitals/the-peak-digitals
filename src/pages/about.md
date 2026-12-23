@@ -3,28 +3,28 @@ title: About
 layout: page.njk
 permalink: /about/
 seo_title: About Olaogun Ismaheel | The Peak Digitals
-seo_description: Meet Olaogun Ismaheel, CEO of The Peak Digitals — a digital strategist helping businesses worldwide with web design, SEO, marketing automation and book production.
+seo_description: Meet Olaogun Ismaheel, CEO of The Peak Digitals. A digital strategist helping businesses worldwide with web design, SEO, marketing automation and book production.
 hero_heading: About Olaogun Ismaheel
-hero_subheading: Digital strategist, founder and author-support specialist — working with clients worldwide.
+hero_subheading: Digital strategist and founder. I work with clients worldwide.
 ---
 
 Hello! I'm **Olaogun Ismaheel**, the CEO of The Peak Digitals.
 
-I help service providers and ecommerce brands grow with **website development, SEO, marketing and automation**. I also support authors from first idea to published book — **alpha & beta reading, editing, proofreading, formatting and publishing on Amazon** and other platforms.
+I help service providers and online stores grow. I do **website development, SEO, marketing and automation**. I also help authors get from the first idea to a published book: **alpha & beta reading, editing, proofreading, formatting, and publishing on Amazon** and other platforms.
 
 ### What I believe
 
-Good work starts with listening. Before I write a line of code or a single word, I want to understand your goal. The best website, campaign or book is the one built around *your* outcome.
+Good work starts with listening. Before I write a line of code or a single word, I want to know what you're trying to achieve. The best website, campaign or book is the one built around your goal.
 
 ### How I work
 
-- **Clear communication** — I listen first, then do the work your way.
-- **Service as described** — you get what we agreed on.
-- **On-time delivery** — I finish on time, every time.
-- **Ongoing support** — I'm still here after launch.
+- **Clear communication.** I listen first, then do the work your way.
+- **Service as described.** You get what we agreed on.
+- **On-time delivery.** I finish on time, every time.
+- **Ongoing support.** I'm still here after launch.
 
 ### Where I'm based
 
-I'm based in **Ibadan, Nigeria**, and work remotely with clients across the **United States**, the **United Kingdom** and worldwide.
+I'm based in **Ibadan, Nigeria**. I work remotely with clients in the **United States**, the **United Kingdom** and worldwide.
 
 If you have a project in mind, [send me a message](/contact/) and let's talk.
