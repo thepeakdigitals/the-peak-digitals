@@ -3,10 +3,10 @@ order: 7
 permalink: false
 question: What is a Google Knowledge Panel, and can you guarantee one?
 answer: |
-  A **Google Knowledge Panel** is the information box Google shows beside its search results — your logo, a short description and links to your profiles. It makes your brand look established and trustworthy.
-
-  **I can't guarantee one.** Google decides when to show it, and no one can pay for it. What I do is set up everything Google needs: your business details, the entity information on your website, and the sources Google uses to verify you. Some panels appear within a few weeks; others take longer.
-
-  A **Google Business Profile** is different — you own it, and it shows when people search your business name. I set it up and verify it for you.
+  Google shows a box next to its search results for brands it knows well. That box is the Knowledge Panel. It usually has a logo, a short description and some links.
+  
+  I can't promise you'll get one. Google decides that, and nobody can pay for it. What I do is set up the things Google looks at: your business details, the information on your website, and the places Google checks to confirm you are real. Sometimes a panel shows up within a few weeks. Sometimes it takes much longer.
+  
+  A Google Business Profile is different. You own that one, and it shows when people search your business name. I set it up and verify it for you.
 tags: faqs
 ---

@@ -3,6 +3,6 @@ order: 4
 permalink: false
 question: How do I get started?
 answer: |
-  Send a message through the [contact form](/contact/) or call **{{ site.phone1 }}**. Tell me about your business goal and I'll reply within 24 hours with clear next steps.
+  Send a message through the [contact form](/contact/) or call +234 916 815 6897. Tell me what you're trying to achieve and I'll get back to you within 24 hours.
 tags: faqs
 ---

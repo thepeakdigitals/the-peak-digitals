@@ -3,8 +3,8 @@ order: 2
 permalink: false
 question: How much does a website cost?
 answer: |
-  Pricing depends on the scope — the number of pages, features (ecommerce, booking, membership) and integrations you need.
-
-  Send a message with your requirements and you'll receive a **clear, fixed quote** before any work begins, so there are no surprises.
+  It depends on what you need: how many pages, and whether you want things like a store, booking or membership.
+  
+  Send me your requirements and I'll send a fixed quote before any work starts.
 tags: faqs
 ---
