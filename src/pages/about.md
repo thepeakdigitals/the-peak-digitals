@@ -27,6 +27,6 @@ Good work starts with listening. Before I write a line of code or a single word,
 
 ### Where I'm based
 
-I'm based in **Osun, Nigeria**. I work remotely with clients in the **United States**, the **United Kingdom** and worldwide.
+I'm based in **Osun, Nigeria**. I work remotely with clients in the **United States**, the **United Kingdom**, **Canada**, **Australia** and worldwide.
 
 If you have a project in mind, [send me a message](/contact/) and let's talk.
