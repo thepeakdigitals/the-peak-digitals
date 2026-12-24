@@ -2,15 +2,17 @@
 title: About
 layout: page.njk
 permalink: /about/
-seo_title: About Olaogun Ismaheel | The Peak Digitals
-seo_description: Meet Olaogun Ismaheel, CEO of The Peak Digitals. A digital strategist helping businesses worldwide with web design, SEO, marketing automation and book production.
-hero_heading: About Olaogun Ismaheel
+seo_title: About Ismaheel Olaogun | The Peak Digitals
+seo_description: Meet Ismaheel Olaogun, CEO of The Peak Digitals. A digital strategist helping businesses and authors worldwide with web design, SEO, marketing automation and book production.
+hero_heading: About Ismaheel Olaogun
 hero_subheading: Digital strategist and founder. I work with clients worldwide.
 ---
 
-Hello! I'm **Olaogun Ismaheel**, the CEO of The Peak Digitals.
+Hello! I'm **Ismaheel Olaogun**, the CEO of The Peak Digitals.
 
-I help service providers and online stores grow. I do **website development, SEO, marketing and automation**. I also help authors get from the first idea to a published book: **alpha & beta reading, editing, proofreading, formatting, and publishing on Amazon** and other platforms.
+I help businesses get found online. I build clean, fast websites, set up SEO and Google profiles, and automate the repeat marketing tasks, so they take less of your time.
+
+I also help authors. From the first idea to a book in readers' hands: alpha and beta reading, editing, proofreading, formatting, and publishing on Amazon and other platforms.
 
 ### What I believe
 
