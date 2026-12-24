@@ -7,7 +7,7 @@ seo_description: >-
   publishing.
 layout: home.njk
 permalink: /
-hero_heading: Websites, SEO & Books for Brands and Authors
+hero_heading: Everything Your Business Needs to Work Online
 hero_subheading: >-
   Helping businesses and authors grow online. Clear communication, and I
   finish on time.
