@@ -2,6 +2,7 @@
 permalink: false
 title: Marketing & Automation
 summary: Marketing that saves you time and brings in customers.
+image: /assets/uploads/service-marketing-automation.jpg
 description: |
   You probably repeat the same marketing tasks every week. I set up systems that do them for you, so you can focus on your business.
   

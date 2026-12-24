@@ -57,6 +57,7 @@ content:
       - { name: title, type: string, required: true, label: Service name }
       - { name: summary, type: text, label: 'Short description' }
       - { name: description, type: rich-text, label: 'Full description' }
+      - { name: image, type: image, label: 'Illustration picture' }
       - name: icon
         type: select
         options:

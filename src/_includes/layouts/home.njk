@@ -43,10 +43,12 @@ layout: base.njk
     <div class="grid grid-3">
       {% for s in collections.services %}
       {% if s.data.group == 'digital' %}
-      <div class="card hover">
-        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
-        <h3>{{ s.data.title }}</h3>
-        <p>{{ s.data.summary }}</p>
+      <div class="card hover{% if s.data.image %} has-img{% endif %}">
+        {% if s.data.image %}<img class="card-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
+        <div class="card-body">
+          <h3>{{ s.data.title }}</h3>
+          <p>{{ s.data.summary }}</p>
+        </div>
       </div>
       {% endif %}
       {% endfor %}
@@ -56,10 +58,12 @@ layout: base.njk
     <div class="grid grid-2">
       {% for s in collections.services %}
       {% if s.data.group == 'books' %}
-      <div class="card hover">
-        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
-        <h3>{{ s.data.title }}</h3>
-        <p>{{ s.data.summary }}</p>
+      <div class="card hover{% if s.data.image %} has-img{% endif %}">
+        {% if s.data.image %}<img class="card-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
+        <div class="card-body">
+          <h3>{{ s.data.title }}</h3>
+          <p>{{ s.data.summary }}</p>
+        </div>
       </div>
       {% endif %}
       {% endfor %}

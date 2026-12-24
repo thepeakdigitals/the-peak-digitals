@@ -2,6 +2,7 @@
 permalink: false
 title: SEO, Knowledge Panel & Google Business Profile
 summary: Get found on Google. SEO, Google Business Profile and Knowledge Panel setup.
+image: /assets/uploads/service-seo-knowledge-panel.jpg
 description: |
   Showing up on Google is one of the best long-term investments you can make. I help people who are searching for what you offer find you.
   

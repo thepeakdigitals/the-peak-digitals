@@ -16,8 +16,8 @@ layout: base.njk
     <div class="services-list">
       {% for s in collections.services %}
       {% if s.data.group == 'digital' %}
-      <div class="service-row">
-        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
+      <div class="service-row{% if s.data.image %} has-img{% endif %}">
+        {% if s.data.image %}<img class="row-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
         <div>
           <h3>{{ s.data.title }}</h3>
           <p class="muted">{{ s.data.summary }}</p>
@@ -32,8 +32,8 @@ layout: base.njk
     <div class="services-list">
       {% for s in collections.services %}
       {% if s.data.group == 'books' %}
-      <div class="service-row">
-        <div class="icon">{{ icon(s.data.icon) | safe }}</div>
+      <div class="service-row{% if s.data.image %} has-img{% endif %}">
+        {% if s.data.image %}<img class="row-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
         <div>
           <h3>{{ s.data.title }}</h3>
           <p class="muted">{{ s.data.summary }}</p>
