@@ -7,6 +7,6 @@ seo_description: >-
   publishing.
 layout: home.njk
 permalink: /
-hero_heading: Everything Your Business Needs to Work Online
-hero_subheading: Easy setup → Better ranking → More visits → More customers
+hero_heading: Everything You Need to Get Found Online
+hero_subheading: Done for you → Rank on Google → More visits → More readers and customers
 ---
