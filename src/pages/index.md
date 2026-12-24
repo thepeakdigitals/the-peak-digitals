@@ -8,5 +8,5 @@ seo_description: >-
 layout: home.njk
 permalink: /
 hero_heading: Everything your business or book needs to get found online
-hero_subheading: Done for you → Rank on Google → More visits → More readers and customers
+hero_subheading: Done for you → Rank on Google → More visits → More customers
 ---
