@@ -23,6 +23,7 @@ content:
       - { name: phone2_intl, type: string, label: 'Phone 2 (international format)' }
       - { name: whatsapp, type: string, label: 'WhatsApp link' }
       - { name: email, type: string, label: Email }
+      - { name: projects_count, type: string, label: 'Projects delivered (shown in the hero)' }
       - { name: facebook, type: string, label: Facebook URL }
       - { name: linkedin, type: string, label: LinkedIn URL }
       - { name: instagram, type: string, label: Instagram URL }
