@@ -10,8 +10,6 @@ description: |
   I also set up the Google profiles people check before they trust you: your **Google Business Profile**, and the sources Google needs to show your **Knowledge Panel**, the box beside search results.
   
   SEO usually shows results in 3 to 6 months. I send regular reports so you know what's happening.
-  
-  **What you get:** keyword research, on-page SEO, technical fixes, Google Business Profile setup, Knowledge Panel setup and review management.
 icon: search
 group: digital
 order: 3
