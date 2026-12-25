@@ -21,12 +21,12 @@ Good work starts with listening. Before I write a line of code or a single word,
 
 ### How I work
 
-<img class="prose-photo" src="/assets/portrait-work.jpg" alt="Ismaheel at work">
-
 - **Clear communication.** I listen first, then do the work your way.
 - **Service as described.** You get what we agreed on.
 - **On-time delivery.** I finish on time, every time.
 - **Ongoing support.** I'm still here after launch.
+
+<img class="prose-photo" src="/assets/portrait-work.jpg" alt="Ismaheel at work">
 
 ### Where I'm based
 
