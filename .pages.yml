@@ -46,6 +46,9 @@ content:
         default: page.njk
       - { name: hero_heading, type: string, label: 'Big heading' }
       - { name: hero_subheading, type: text, label: 'Small intro text under the heading' }
+      - { name: bio_photo_1, type: image, label: 'Bio page photo 1 (left)' }
+      - { name: bio_photo_2, type: image, label: 'Bio page photo 2 (middle)' }
+      - { name: bio_photo_3, type: image, label: 'Bio page photo 3 (right)' }
       - { name: permalink, type: string, label: 'URL path (leave unchanged)', readonly: true }
       - { name: body, type: rich-text, label: 'Page content' }
 
