@@ -58,6 +58,7 @@ content:
       - { name: summary, type: text, label: 'Short description' }
       - { name: description, type: rich-text, label: 'Full description' }
       - { name: image, type: image, label: 'Illustration picture' }
+      - { name: slug, type: string, hidden: true }
       - name: icon
         type: select
         options:

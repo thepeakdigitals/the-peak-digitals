@@ -237,3 +237,8 @@ ul{margin:0}
   .who-tag{font-size:13px;padding:6px 13px}
   .who-label{width:100%;margin:0 0 2px}
 }
+
+/* Clickable service cards (link through to the Services page) */
+a.card{display:block;color:inherit}
+.card-more{display:inline-block;margin-top:14px;color:var(--gold-2);font-weight:600;font-size:.9rem}
+.service-row{scroll-margin-top:110px}

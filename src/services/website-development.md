@@ -3,6 +3,7 @@ permalink: false
 title: Website Development
 summary: A clean, fast website for authors, coaches, consultants and online stores.
 image: /assets/uploads/service-website-development.jpg
+slug: website-development
 description: |
   Your website is often the first thing a customer sees. It should look professional and work well on every device.
   
