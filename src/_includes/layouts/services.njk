@@ -20,7 +20,7 @@ layout: base.njk
     {% if s.data.slug == slug %}
     <div class="chapter{% if (i % 2 == 0) %} flip{% endif %}" id="{{ s.data.slug }}">
       <div class="chapter-text">
-        <span class="chapter-num">{{ ('0' + (i + 1)) | slice(-2) }}</span>
+        <span class="chapter-num">{{ ['01', '02', '03'][i] }}</span>
         <h3>{{ s.data.title }}</h3>
         <p class="muted">{{ s.data.summary }}</p>
         {{ s.data.description | markdownify | safe }}
@@ -40,7 +40,7 @@ layout: base.njk
     {% if s.data.slug == slug %}
     <div class="chapter{% if (i % 2 == 0) %} flip{% endif %}" id="{{ s.data.slug }}">
       <div class="chapter-text">
-        <span class="chapter-num">{{ ('0' + (i + 4)) | slice(-2) }}</span>
+        <span class="chapter-num">{{ ['04', '05'][i] }}</span>
         <h3>{{ s.data.title }}</h3>
         <p class="muted">{{ s.data.summary }}</p>
         {{ s.data.description | markdownify | safe }}
