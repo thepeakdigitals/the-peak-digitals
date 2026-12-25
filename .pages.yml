@@ -24,6 +24,7 @@ content:
       - { name: whatsapp, type: string, label: 'WhatsApp link' }
       - { name: email, type: string, label: Email }
       - { name: projects_count, type: string, label: 'Projects delivered (shown in the hero)' }
+      - { name: form_action, type: string, label: 'Contact form endpoint (Formspree link)' }
       - { name: facebook, type: string, label: Facebook URL }
       - { name: linkedin, type: string, label: LinkedIn URL }
       - { name: instagram, type: string, label: Instagram URL }

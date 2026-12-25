@@ -244,3 +244,9 @@ a.card{display:block;color:inherit}
 .service-row{scroll-margin-top:110px}
 
 .btn-sm{padding:11px 18px;font-size:.9rem}
+
+/* Quick-start message chips on the contact form */
+.quick-picks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--black);border-radius:999px;
+  padding:7px 14px;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;transition:.15s ease}
+.chip:hover{border-color:var(--gold);color:var(--gold-2)}

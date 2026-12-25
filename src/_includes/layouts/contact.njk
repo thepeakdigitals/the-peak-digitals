@@ -15,7 +15,9 @@ layout: base.njk
     <div class="contact">
       <h2>Send me a message</h2>
       <p class="lead">Fill in the form and I'll reply within 24 hours.</p>
-      <form class="form" action="#" method="post">
+      <form class="form" action="{{ site.form_action if site.form_action else '#' }}" method="post">
+        <input type="hidden" name="_subject" value="New message from thepeakdigitals.com">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <div>
           <label for="name">First name</label>
           <input id="name" name="name" type="text" placeholder="Your name" required>
@@ -30,6 +32,11 @@ layout: base.njk
         </div>
         <div>
           <label for="message">Message</label>
+          <div class="quick-picks" role="group" aria-label="Start with a ready message">
+            <button type="button" class="chip" data-key="website">I need a website</button>
+            <button type="button" class="chip" data-key="book">I need help with my book</button>
+            <button type="button" class="chip" data-key="seo">I need SEO / Google setup</button>
+          </div>
           <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
         </div>
         <div>
@@ -37,6 +44,25 @@ layout: base.njk
           <p class="note">Prefer email? Write to <a href="mailto:{{ site.email }}" style="color:var(--gold)">{{ site.email }}</a></p>
         </div>
       </form>
+      <script>
+        (function () {
+          var ta = document.getElementById('message');
+          var msgs = {
+            website: "Hello Ismaheel,\n\nI need a website for my business.\n\nWhat I do:\n\nMy budget is about:\n",
+            book: "Hello Ismaheel,\n\nI need help with my book.\n\nMy book is about:\n\nI need help with (editing / formatting / publishing):\n",
+            seo: "Hello Ismaheel,\n\nI need help with SEO and my Google presence.\n\nMy business:\n\nMy website (if I have one):\n"
+          };
+          document.querySelectorAll('.chip').forEach(function (chip) {
+            chip.addEventListener('click', function () {
+              var key = chip.getAttribute('data-key');
+              if (msgs[key]) {
+                ta.value = msgs[key];
+                ta.focus();
+              }
+            });
+          });
+        })();
+      </script>
     </div>
 
     <aside>
