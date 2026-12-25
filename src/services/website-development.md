@@ -1,7 +1,7 @@
 ---
 permalink: false
 title: Website Development
-summary: A clean, fast website for authors, coaches, consultants and online stores.
+summary: A clean, fast website for authors, coaches, service providers and online stores.
 image: /assets/uploads/service-website-development.jpg
 slug: website-development
 description: |
