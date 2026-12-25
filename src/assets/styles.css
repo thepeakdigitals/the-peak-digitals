@@ -176,7 +176,7 @@ ul{margin:0}
 .page-hero h1{color:#fff}
 .page-hero .lead{color:#c9c9cf;margin:0}
 .prose{max-width:840px}
-.prose h2{margin-top:34px}
+.prose h2,.prose h3{margin-top:34px}
 .prose img{border-radius:var(--radius)}
 .services-list{display:grid;gap:20px}
 .service-row{display:grid;grid-template-columns:64px 1fr;gap:18px;background:var(--card);
