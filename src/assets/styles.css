@@ -257,5 +257,8 @@ a.card{display:block;color:inherit}
 
 /* Portrait photos */
 .why-grid{display:grid;grid-template-columns:.82fr 1.12fr .96fr;gap:40px;align-items:center}
-.why-photo{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow)}
-.prose-photo{display:block;width:100%;max-width:460px;height:auto;border-radius:14px;margin:0 auto 30px}
+.why-photo,.prose-photo{
+  display:block;width:100%;height:auto;
+  border-radius:18px;border:1px solid var(--line);
+  box-shadow:var(--shadow);background:#fff}
+.prose-photo{max-width:520px;margin:0 auto 30px}
