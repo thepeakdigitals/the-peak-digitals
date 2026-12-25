@@ -9,6 +9,7 @@ layout: base.njk
 </section>
 <section class="section">
   <div class="wrap prose">
+    {% if hero_image %}<img class="prose-photo" src="{{ hero_image }}?v={{ assetVersion }}" alt="{{ hero_heading or title }}">{% endif %}
     {{ content | safe }}
   </div>
 </section>

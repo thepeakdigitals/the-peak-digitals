@@ -253,3 +253,7 @@ a.card{display:block;color:inherit}
 
 /* Contact form status message */
 .form-status{margin-top:14px;font-weight:600;color:var(--gold-2)}
+
+/* Portrait photos */
+.panel-photo{display:block;width:100%;max-width:240px;height:auto;border-radius:14px;margin:0 0 22px}
+.prose-photo{display:block;width:100%;max-width:400px;height:auto;border-radius:14px;margin:0 auto 30px}
