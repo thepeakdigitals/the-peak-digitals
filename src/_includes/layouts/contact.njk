@@ -15,7 +15,7 @@ layout: base.njk
     <div class="contact">
       <h2>Send me a message</h2>
       <p class="lead">Fill in the form and I'll reply within 24 hours.</p>
-      <form class="form" action="{{ site.form_action if site.form_action else '#' }}" method="post">
+      <form class="form" action="{{ site.form_action if site.form_action else '#' }}" method="post" data-email="{{ site.email }}">
         <input type="hidden" name="_subject" value="New message from thepeakdigitals.com">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <div>
@@ -45,8 +45,28 @@ layout: base.njk
           <p class="note">Prefer email? Write to <a href="mailto:{{ site.email }}" style="color:var(--gold)">{{ site.email }}</a></p>
         </div>
       </form>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
       <script>
         (function () {
+          var form = document.querySelector('.form');
+          var status = document.getElementById('form-status');
+          form.addEventListener('submit', function (e) {
+            e.preventDefault();
+            fetch(form.action, {
+              method: 'POST',
+              body: new FormData(form),
+              headers: { 'Accept': 'application/json' }
+            }).then(function (r) {
+              if (r.ok) {
+                form.reset();
+                status.textContent = 'Thanks! Your message is on its way. I will reply within 24 hours.';
+              } else {
+                status.textContent = 'Sorry, that did not send. Please email me directly at ' + form.getAttribute('data-email') + '.';
+              }
+            }).catch(function () {
+              status.textContent = 'Sorry, that did not send. Please email me directly.';
+            });
+          });
           var ta = document.getElementById('message');
           var msgs = {
             website: "Hello Ismaheel,\n\nI need a website for my business.\n\nWhat I do:\n\nMy budget is about:\n",
