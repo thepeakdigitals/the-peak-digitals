@@ -211,8 +211,9 @@ ul{margin:0}
 @media(max-width:960px){
   .grid-4{grid-template-columns:repeat(2,1fr)}
   .grid-3{grid-template-columns:repeat(2,1fr)}
-  .split{grid-template-columns:1fr}
+  .split,.why-grid{grid-template-columns:1fr}
   .contact-grid{grid-template-columns:1fr}
+  .why-photo-wrap{max-width:420px;margin:0 auto}
 }
 @media(max-width:640px){
   .grid-4,.grid-3,.grid-2{grid-template-columns:1fr}
@@ -255,5 +256,6 @@ a.card{display:block;color:inherit}
 .form-status{margin-top:14px;font-weight:600;color:var(--gold-2)}
 
 /* Portrait photos */
-.panel-photo{display:block;width:100%;max-width:240px;height:auto;border-radius:14px;margin:0 0 22px}
-.prose-photo{display:block;width:100%;max-width:400px;height:auto;border-radius:14px;margin:0 auto 30px}
+.why-grid{display:grid;grid-template-columns:.82fr 1.12fr .96fr;gap:40px;align-items:center}
+.why-photo{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow)}
+.prose-photo{display:block;width:100%;max-width:460px;height:auto;border-radius:14px;margin:0 auto 30px}
