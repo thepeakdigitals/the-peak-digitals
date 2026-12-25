@@ -1,6 +1,6 @@
 ---
 permalink: false
-title: Marketing & Automation
+title: Marketing and Automation
 summary: Marketing that saves you time and brings in customers.
 image: /assets/uploads/service-marketing-automation.jpg
 slug: marketing-automation
