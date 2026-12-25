@@ -22,7 +22,7 @@ layout: base.njk
       <div class="chapter-text">
         <span class="chapter-num">{{ ['01', '02', '03'][i] }}</span>
         <h3>{{ s.data.title }}</h3>
-        <p class="muted">{{ s.data.summary }}</p>
+        {% if s.data.slug != 'seo-knowledge-panel-google-business-profile' %}<p class="muted">{{ s.data.summary }}</p>{% endif %}
         {{ s.data.description | markdownify | safe }}
         <p class="mt-2 mb-0"><a class="btn btn-outline btn-sm" href="/contact/">Want to talk more about this? Message me →</a></p>
       </div>
@@ -42,7 +42,7 @@ layout: base.njk
       <div class="chapter-text">
         <span class="chapter-num">{{ ['04', '05'][i] }}</span>
         <h3>{{ s.data.title }}</h3>
-        <p class="muted">{{ s.data.summary }}</p>
+        {% if s.data.slug != 'seo-knowledge-panel-google-business-profile' %}<p class="muted">{{ s.data.summary }}</p>{% endif %}
         {{ s.data.description | markdownify | safe }}
         <p class="mt-2 mb-0"><a class="btn btn-outline btn-sm" href="/contact/">Want to talk more about this? Message me →</a></p>
       </div>
