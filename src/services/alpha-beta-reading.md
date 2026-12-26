@@ -1,6 +1,6 @@
 ---
 permalink: false
-title: Alpha Reading, Beta Reading & Cultural Sensitivity Reading
+title: Alpha & Beta Reading and Cultural Sensitivity Reading
 summary: Honest feedback and cultural sensitivity checks before you publish.
 image: /assets/uploads/service-alpha-beta-reading.jpg
 slug: alpha-reading-beta-reading
