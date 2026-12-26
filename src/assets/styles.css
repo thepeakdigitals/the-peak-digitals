@@ -125,7 +125,7 @@ ul{margin:0}
 .proj:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
 .proj .thumb{height:200px;background:linear-gradient(135deg,var(--black-2),var(--black-3));
   display:grid;place-items:center;color:#a9a9b0;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}
-.proj .thumb img{width:100%;height:100%;object-fit:cover}
+.proj .thumb img{width:100%;height:100%;object-fit:cover;object-position:top}
 .proj .body{padding:20px}
 .proj .tag{font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-2)}
 .proj h3{margin:6px 0 4px}

@@ -89,6 +89,8 @@ content:
       - { name: description, type: text, label: Description }
       - { name: result, type: string, label: 'Result / outcome' }
       - { name: image, type: image, label: Project image }
+      - { name: group, type: select, label: 'Service group', options: { values: [web, marketing, books, seo] } }
+      - { name: draft, type: boolean, label: 'Hide this project (draft)' }
       - { name: permalink, type: boolean, hidden: true }
       - { name: tags, type: string, hidden: true, default: projects }
 

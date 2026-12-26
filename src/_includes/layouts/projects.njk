@@ -10,11 +10,13 @@ layout: base.njk
 
 <section class="section">
   <div class="wrap">
+    <h3 class="group-title">Website Development</h3>
     <div class="grid grid-3">
       {% for p in collections.projects %}
+      {% if p.data.group == 'web' %}
       <article class="proj">
         <div class="thumb">
-          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}">{% else %}{{ p.data.category or 'Project' }}{% endif %}
+          {% if p.data.image %}<img src="{{ p.data.image }}?v={{ assetVersion }}" alt="{{ p.data.title }}" loading="lazy">{% else %}{{ p.data.category or 'Project' }}{% endif %}
         </div>
         <div class="body">
           <span class="tag">{{ p.data.category or 'Project' }}</span>
@@ -23,6 +25,45 @@ layout: base.njk
           {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
         </div>
       </article>
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <h3 class="group-title">Marketing &amp; Automation</h3>
+    <div class="grid grid-3">
+      {% for p in collections.projects %}
+      {% if p.data.group == 'marketing' %}
+      <article class="proj">
+        <div class="thumb">
+          {% if p.data.image %}<img src="{{ p.data.image }}?v={{ assetVersion }}" alt="{{ p.data.title }}" loading="lazy">{% else %}{{ p.data.category or 'Project' }}{% endif %}
+        </div>
+        <div class="body">
+          <span class="tag">{{ p.data.category or 'Project' }}</span>
+          <h3>{{ p.data.title }}</h3>
+          <p>{{ p.data.description }}</p>
+          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
+        </div>
+      </article>
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <h3 class="group-title">Book &amp; Ebook Production</h3>
+    <div class="grid grid-3">
+      {% for p in collections.projects %}
+      {% if p.data.group == 'books' %}
+      <article class="proj">
+        <div class="thumb">
+          {% if p.data.image %}<img src="{{ p.data.image }}?v={{ assetVersion }}" alt="{{ p.data.title }}" loading="lazy">{% else %}{{ p.data.category or 'Project' }}{% endif %}
+        </div>
+        <div class="body">
+          <span class="tag">{{ p.data.category or 'Project' }}</span>
+          <h3>{{ p.data.title }}</h3>
+          <p>{{ p.data.description }}</p>
+          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
+        </div>
+      </article>
+      {% endif %}
       {% endfor %}
     </div>
 
