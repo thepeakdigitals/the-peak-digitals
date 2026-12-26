@@ -8,67 +8,33 @@ layout: base.njk
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="web">
+  <div class="wrap portfolio-block">
+    <h2>Website Development</h2>
+    <img class="portfolio-img" src="/assets/portfolio/ecommerce-website.jpg?v={{ assetVersion }}" alt="Ecommerce website built for a client" loading="lazy" decoding="async">
+    <p class="lead">Done for clients: an ecommerce website and a digital product store.</p>
+  </div>
+</section>
+
+<section class="section alt" id="marketing">
+  <div class="wrap portfolio-block">
+    <h2>Marketing &amp; Automation</h2>
+    <img class="portfolio-img" src="/assets/portfolio/affiliate-marketing-funnel.jpg?v={{ assetVersion }}" alt="Affiliate marketing funnel built for a client" loading="lazy" decoding="async">
+    <p class="lead">Done for clients: a sales funnel, an affiliate program setup, social media page management and Meta Business Suite management.</p>
+  </div>
+</section>
+
+<section class="section" id="books">
+  <div class="wrap portfolio-block">
+    <h2>Book &amp; Ebook Production</h2>
+    <img class="portfolio-img" src="/assets/portfolio/book-formatting.png?v={{ assetVersion }}" alt="Book formatting done for a client" loading="lazy" decoding="async">
+    <p class="lead">Done for clients: book formatting and a beta read.</p>
+  </div>
+</section>
+
+<section class="section alt">
   <div class="wrap">
-    <p class="lead center">These projects were done for clients.</p>
-    <h3 class="group-title" id="web">Website Development</h3>
-    <div class="grid grid-3">
-      {% for p in collections.projects %}
-      {% if p.data.group == 'web' %}
-      <article class="proj">
-        <div class="thumb">
-          {% if p.data.image %}<img src="{{ p.data.image }}?v={{ assetVersion }}" alt="{{ p.data.title }}" loading="lazy">{% else %}{{ p.data.category or 'Project' }}{% endif %}
-        </div>
-        <div class="body">
-          <span class="tag">{{ p.data.category or 'Project' }}</span>
-          <h3>{{ p.data.title }}</h3>
-          <p>{{ p.data.description }}</p>
-          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
-        </div>
-      </article>
-      {% endif %}
-      {% endfor %}
-    </div>
-
-    <h3 class="group-title" id="marketing">Marketing &amp; Automation</h3>
-    <div class="grid grid-3">
-      {% for p in collections.projects %}
-      {% if p.data.group == 'marketing' %}
-      <article class="proj">
-        <div class="thumb">
-          {% if p.data.image %}<img src="{{ p.data.image }}?v={{ assetVersion }}" alt="{{ p.data.title }}" loading="lazy">{% else %}{{ p.data.category or 'Project' }}{% endif %}
-        </div>
-        <div class="body">
-          <span class="tag">{{ p.data.category or 'Project' }}</span>
-          <h3>{{ p.data.title }}</h3>
-          <p>{{ p.data.description }}</p>
-          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
-        </div>
-      </article>
-      {% endif %}
-      {% endfor %}
-    </div>
-
-    <h3 class="group-title" id="books">Book &amp; Ebook Production</h3>
-    <div class="grid grid-3">
-      {% for p in collections.projects %}
-      {% if p.data.group == 'books' %}
-      <article class="proj">
-        <div class="thumb">
-          {% if p.data.image %}<img src="{{ p.data.image }}?v={{ assetVersion }}" alt="{{ p.data.title }}" loading="lazy">{% else %}{{ p.data.category or 'Project' }}{% endif %}
-        </div>
-        <div class="body">
-          <span class="tag">{{ p.data.category or 'Project' }}</span>
-          <h3>{{ p.data.title }}</h3>
-          <p>{{ p.data.description }}</p>
-          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
-        </div>
-      </article>
-      {% endif %}
-      {% endfor %}
-    </div>
-
-    <div class="cta-band mt-3">
+    <div class="cta-band">
       <h2>Want results like these?</h2>
       <p>Tell me about your project and I'll reply within 24 hours.</p>
       <a class="btn btn-gold" href="/contact/">Start your project</a>

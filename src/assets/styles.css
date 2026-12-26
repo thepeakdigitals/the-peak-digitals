@@ -284,3 +284,8 @@ a.card{display:block;color:inherit}
   .chapter h3{font-size:1.6rem}
 }
 #web,#marketing,#books{scroll-margin-top:110px}
+/* portfolio: one picture + one line per category */
+.portfolio-block{max-width:760px;text-align:center}
+.portfolio-block h2{margin-bottom:24px}
+.portfolio-img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);display:block;margin:0 auto 22px}
+.portfolio-block .lead{margin:0 auto}
