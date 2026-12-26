@@ -292,3 +292,5 @@ a.card{display:block;color:inherit}
 .portfolio-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow);display:block}
 @media(max-width:860px){.portfolio-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.portfolio-grid{grid-template-columns:1fr}}
+.portfolio-grid a{display:block;cursor:zoom-in;transition:transform .2s ease}
+.portfolio-grid a:hover{transform:translateY(-3px)}
