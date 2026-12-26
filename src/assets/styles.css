@@ -284,8 +284,11 @@ a.card{display:block;color:inherit}
   .chapter h3{font-size:1.6rem}
 }
 #web,#marketing,#books{scroll-margin-top:110px}
-/* portfolio: one picture + one line per category */
-.portfolio-block{max-width:760px;text-align:center}
-.portfolio-block h2{margin-bottom:24px}
-.portfolio-img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);display:block;margin:0 auto 22px}
-.portfolio-block .lead{margin:0 auto}
+/* portfolio: heading, one line, then a small grid of pictures */
+.portfolio-block{max-width:1000px;text-align:center}
+.portfolio-block h2{margin-bottom:12px}
+.portfolio-block .lead{margin:0 auto 32px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.portfolio-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow);display:block}
+@media(max-width:860px){.portfolio-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.portfolio-grid{grid-template-columns:1fr}}
