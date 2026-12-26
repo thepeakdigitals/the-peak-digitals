@@ -5,5 +5,5 @@ permalink: /projects/
 seo_title: Portfolio & Past Projects | The Peak Digitals
 seo_description: See real results. Ecommerce websites, marketing funnels, affiliate setups, digital product stores, social media management and book formatting projects by The Peak Digitals.
 hero_heading: My Projects
-hero_subheading: A few projects I've delivered for clients.
+hero_subheading: Work I have delivered for clients.
 ---

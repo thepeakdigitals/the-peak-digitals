@@ -103,22 +103,33 @@ layout: base.njk
     <div class="center">
       <span class="eyebrow">Portfolio</span>
       <h2>Some of my past projects</h2>
-      <p class="lead">A few examples of work delivered for clients.</p>
+      <p class="lead">Work I have delivered for clients, by service.</p>
     </div>
     <div class="grid grid-3 mt-3">
-      {% for p in collections.projects.slice(0, 6) %}
-      <article class="proj">
-        <div class="thumb">
-          {% if p.data.image %}<img src="{{ p.data.image }}" alt="{{ p.data.title }}">{% else %}{{ p.data.category or 'Project' }}{% endif %}
+      <a class="card hover has-img" href="/projects/#web">
+        <img class="card-img" src="/assets/portfolio/ecommerce-website.png?v={{ assetVersion }}" alt="Ecommerce website project" loading="lazy">
+        <div class="card-body">
+          <h3>Website Development</h3>
+          <p>Online stores and digital product stores.</p>
+          <span class="card-more">See these projects →</span>
         </div>
-        <div class="body">
-          <span class="tag">{{ p.data.category or 'Project' }}</span>
-          <h3>{{ p.data.title }}</h3>
-          <p>{{ p.data.description }}</p>
-          {% if p.data.result %}<p class="result">{{ p.data.result }}</p>{% endif %}
+      </a>
+      <a class="card hover has-img" href="/projects/#marketing">
+        <img class="card-img" src="/assets/portfolio/affiliate-marketing-funnel.jpg?v={{ assetVersion }}" alt="Affiliate marketing funnel project" loading="lazy">
+        <div class="card-body">
+          <h3>Marketing &amp; Automation</h3>
+          <p>Funnels, affiliate programs and social media management.</p>
+          <span class="card-more">See these projects →</span>
         </div>
-      </article>
-      {% endfor %}
+      </a>
+      <a class="card hover has-img" href="/projects/#books">
+        <img class="card-img" src="/assets/portfolio/book-formatting.png?v={{ assetVersion }}" alt="Book formatting project" loading="lazy">
+        <div class="card-body">
+          <h3>Book &amp; Ebook Production</h3>
+          <p>Beta reads and book formatting.</p>
+          <span class="card-more">See these projects →</span>
+        </div>
+      </a>
     </div>
     <div class="center mt-3">
       <a class="btn btn-outline" href="/projects/">View all projects</a>

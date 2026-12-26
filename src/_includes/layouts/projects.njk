@@ -10,7 +10,8 @@ layout: base.njk
 
 <section class="section">
   <div class="wrap">
-    <h3 class="group-title">Website Development</h3>
+    <p class="lead center">These projects were done for clients.</p>
+    <h3 class="group-title" id="web">Website Development</h3>
     <div class="grid grid-3">
       {% for p in collections.projects %}
       {% if p.data.group == 'web' %}
@@ -29,7 +30,7 @@ layout: base.njk
       {% endfor %}
     </div>
 
-    <h3 class="group-title">Marketing &amp; Automation</h3>
+    <h3 class="group-title" id="marketing">Marketing &amp; Automation</h3>
     <div class="grid grid-3">
       {% for p in collections.projects %}
       {% if p.data.group == 'marketing' %}
@@ -48,7 +49,7 @@ layout: base.njk
       {% endfor %}
     </div>
 
-    <h3 class="group-title">Book &amp; Ebook Production</h3>
+    <h3 class="group-title" id="books">Book &amp; Ebook Production</h3>
     <div class="grid grid-3">
       {% for p in collections.projects %}
       {% if p.data.group == 'books' %}
