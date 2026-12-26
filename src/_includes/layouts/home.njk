@@ -44,7 +44,7 @@ layout: base.njk
       {% for s in collections.services %}
       {% if s.data.group == 'digital' %}
       <a class="card hover{% if s.data.image %} has-img{% endif %}" href="/services/#{{ s.data.slug }}">
-        {% if s.data.image %}<img class="card-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
+        {% if s.data.image %}<img class="card-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}" loading="lazy" decoding="async">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
         <div class="card-body">
           <h3>{{ s.data.title }}</h3>
           <p>{{ s.data.summary }}</p>
@@ -60,7 +60,7 @@ layout: base.njk
       {% for s in collections.services %}
       {% if s.data.group == 'books' %}
       <a class="card hover{% if s.data.image %} has-img{% endif %}" href="/services/#{{ s.data.slug }}">
-        {% if s.data.image %}<img class="card-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
+        {% if s.data.image %}<img class="card-img" src="{{ s.data.image }}?v={{ assetVersion }}" alt="{{ s.data.title }}" loading="lazy" decoding="async">{% else %}<div class="icon">{{ icon(s.data.icon) | safe }}</div>{% endif %}
         <div class="card-body">
           <h3>{{ s.data.title }}</h3>
           <p>{{ s.data.summary }}</p>
@@ -76,7 +76,7 @@ layout: base.njk
 <section class="section alt">
   <div class="wrap why-grid">
     <div class="why-photo-wrap">
-      <img class="why-photo" src="/assets/portrait-main.png?v={{ assetVersion }}" alt="Ismaheel Olaogun, Founder of The Peak Digitals">
+      <img class="why-photo" src="/assets/portrait-main.png?v={{ assetVersion }}" alt="Ismaheel Olaogun, Founder of The Peak Digitals" loading="lazy" decoding="async">
     </div>
     <div>
       <span class="eyebrow">Why me</span>
@@ -107,7 +107,7 @@ layout: base.njk
     </div>
     <div class="grid grid-3 mt-3">
       <a class="card hover has-img" href="/projects/#web">
-        <img class="card-img" src="/assets/portfolio/ecommerce-website.png?v={{ assetVersion }}" alt="Ecommerce website project" loading="lazy">
+        <img class="card-img" src="/assets/portfolio/ecommerce-website.jpg?v={{ assetVersion }}" alt="Ecommerce website project" loading="lazy">
         <div class="card-body">
           <h3>Website Development</h3>
           <p>Online stores and digital product stores.</p>

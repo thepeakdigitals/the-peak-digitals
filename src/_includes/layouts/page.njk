@@ -12,7 +12,7 @@ layout: base.njk
     {% if bio_photo_1 or bio_photo_2 or bio_photo_3 %}
     <div class="bio-photos">
       {% for img in [bio_photo_1, bio_photo_2, bio_photo_3] %}
-      {% if img %}<div class="bio-photo"><img src="{{ img }}?v={{ assetVersion }}" alt="{{ hero_heading or title }}"></div>{% endif %}
+      {% if img %}<div class="bio-photo"><img src="{{ img }}?v={{ assetVersion }}" alt="{{ hero_heading or title }}" loading="lazy" decoding="async"></div>{% endif %}
       {% endfor %}
     </div>
     {% endif %}
